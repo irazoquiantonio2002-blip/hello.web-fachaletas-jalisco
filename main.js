@@ -1,5 +1,5 @@
 /* ============================================================
-   main.js — Fachaletas y Recubrimientos Jalisco
+   main.js — Grupo Kavex · Remolques Industriales
    Vanilla JS puro · Sin librerías externas
    Big Tech level animations — Premium UI/UX
 ============================================================ */
@@ -582,11 +582,11 @@ function initForm() {
         const project = this.querySelector('select').value;
         const msg     = this.querySelector('textarea').value.trim();
         const text = encodeURIComponent(
-            `Hola Jose, me contacto desde la página web.\n\n` +
+            `Hola, me contacto desde la página web de Kavex.\n\n` +
             `*Nombre:* ${name}\n*Teléfono:* ${phone}\n` +
             `*Proyecto:* ${project || 'No especificado'}\n*Descripción:* ${msg}`
         );
-        window.open(`https://wa.me/523322558095?text=${text}`, '_blank');
+        window.open(`https://wa.me/528139171656?text=${text}`, '_blank');
     });
 }
 
